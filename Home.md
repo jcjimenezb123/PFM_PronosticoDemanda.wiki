@@ -69,3 +69,9 @@ talla 29    140		12%
 talla 30     90		 7% 
 
 **Total       120        100%**
+
+### Existencia
+Cantidad de pares o piezas que hay en las tiendas
+
+### Negado
+Cantidad 0 de existencia
