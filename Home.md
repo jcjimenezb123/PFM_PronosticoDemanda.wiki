@@ -3,6 +3,7 @@ Tienda de venta de artículos por catálogo en México. Sus principales líneas 
 
 ### Tienda
 Tienda física donde se tienen los artículos organizados por catálogo y marca. Price Shoes cuenta con 17 tiendas en la república mexicana y al rededor de 80 tiendas comunidad que dependen de una tienda matriz.
+Tiendas: _Vallejo, Iztapalapa, Ecatepec, Veracruz, León, Puebla, Tijuana, Guadalajara atemajac, Guadalajara centro, Centro, Aguascalientes, Toluca, Naucalpan, Arco norte_.
 
 ### Socio
 Persona que se asocia a Price Shoes, obtiene una credencial en la compra de un catálogo y tiene precios preferenciales. Lo socios tienen a su vez clientes a los cuales vende con un margen de utilidad. Los socios ofrecen los catálogos a sus clientes para hacer sus pedidos. Los socios surten los pedidos en las tiendas, pagan el total de la mercancía que compran y entregan la mercancía a sus clientes. Los socios llevan el control del cobro de sus clientes.
@@ -11,26 +12,26 @@ Persona que se asocia a Price Shoes, obtiene una credencial en la compra de un c
 Personas que compran a los socios, también pueden comprar en las tiendas a un precio normal.
 
 ### Catálogo
-Catálgo físico donde se muestran los artículos, están oranizados por Caballeros, muejeres y niños, marcas y colores.
+Catálgo físico donde se muestran los artículos, están oranizados por caballeros, muejeres y niños, marcas y colores.
 
 ### Artículo
-Artículos a la venta que se identifican por Marca-Modelo-Color-Corrida, por ejemplo: Nike 8044 Blanco RT
+Artículos a la venta que se identifican por Marca-Modelo-Color-Corrida, por ejemplo: _Nike 8044 Blanco RT_
 
 ### Marca
-Marca del artículo, existen marcas de proveedor por ejemplo: Nike, Flexi, Puma, etc. También hay marcas propias por ejemplo: Vivi Shoes, Schatz, Tierra bendita, etc.
+Marca del artículo, existen **marcas de proveedor** por ejemplo: _Nike, Flexi, Puma_, etc. También hay **marcas propias** por ejemplo: _Vivi Shoes, Schatz, Tierra bendita,_ etc.
  
 ### Color
 Color principal del artículo, en algunos casos los colores son combinados Azul-Amarillo, Rojo-Rosa.
 
 ### Talla
-Talla del artículo, puede ser numérica como talla 22, talla 23, o alfabética como Chica, Mediana, Grande o unitalla.
+Talla del artículo, puede ser numérica como talla _22_, talla _23_, o alfabética como _Chica_, _Mediana_, _Grande_ o _unitalla_.
 
 ### Corrida
 Agrupación de tallas, por ejemplo corrida RT que agrupa las tallas 22 a la 30
 
 ### Segmentación
 La segmentación se compone de 4 niveles de agrupación de artículos:
-* División: Por ejemplo **Calzado**
-  * Sección: Por ejemplo **Botas**
-    * Categoría: Por ejemplo **Dama**
-      * Subcategoría: Por ejemplo **Vestir**
+* División: Por ejemplo _Calzado_
+  * Sección: Por ejemplo _Botas_
+    * Categoría: Por ejemplo _Dama_
+      * Subcategoría: Por ejemplo _Vestir_
