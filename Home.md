@@ -16,6 +16,9 @@ Catálgo físico donde se muestran los artículos, están oranizados por Caballe
 ### Artículo
 Artículos a la venta que se identifican por Marca-Modelo-Color-Corrida, por ejemplo: Nike 8044 Blanco RT
 
+### Marca
+Marca del artículo, existen marcas de proveedor por ejemplo: Nike, Flexi, Puma, etc. También hay marcas propias por ejemplo: Vivi Shoes, Schatz, Tierra bendita, etc.
+ 
 ### Color
 Color principal del artículo, en algunos casos los colores son combinados Azul-Amarillo, Rojo-Rosa.
 
