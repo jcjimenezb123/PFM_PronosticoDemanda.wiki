@@ -25,3 +25,9 @@ Talla del artículo, puede ser numérica como talla 22, talla 23, o alfabética 
 ### Corrida
 Agrupación de tallas, por ejemplo corrida RT que agrupa las tallas 22 a la 30
 
+### Segmentación
+La segmentación se compone de 4 niveles de agrupación en los artículos en cada tipo.
+* División: Por ejemplo **Calzado**
+* Sección: Por ejemplo **Botas**
+* Categoría: Por ejemplo **Dama**
+* Subcategoría: Por ejemplo **Vestir**
