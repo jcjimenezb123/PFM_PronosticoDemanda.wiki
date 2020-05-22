@@ -35,3 +35,26 @@ La segmentación se compone de 4 niveles de agrupación de artículos:
   * Sección: Por ejemplo _Botas_
     * Categoría: Por ejemplo _Dama_
       * Subcategoría: Por ejemplo _Vestir_
+
+### Demanda
+Pronóstico de venta por tienda-artículo-semana
+
+### Sugerido
+Promedio de venta diario de días anteriores. Por ejemplo:
+Sugerido de 7 días: promedio de venta de los últimos 7 días.
+Sugerido de 14 días: promedio de venta de los últimos 14 días.
+El sugerido puede ser a nivel tienda-artículo o (todas las tiendas)-artículo
+
+### Curva de venta
+Participación de venta de cada talla. Por ejemplo
+Talla      Venta      Curva
+talla 22    100		 8%
+talla 23    120		10%
+talla 24    130		11%
+talla 25    155		13%
+talla 26    165		14%
+talla 27    160		13%
+talla 28    150		12%
+talla 29    140		12%
+talla 30     90		 7%
+**Total       120        100%**
