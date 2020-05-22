@@ -14,8 +14,12 @@ Personas que compran a los socios, también pueden comprar en las tiendas a un p
 ### Catálogo
 Catálgo físico donde se muestran los artículos, están oranizados por caballeros, muejeres y niños, marcas y colores.
 
-### Artículo
-Artículos a la venta que se identifican por Marca-Modelo-Color-Corrida, por ejemplo: _Nike 8044 Blanco RT_
+### Artículo/Modelo
+Artículos a la venta que se identifican por Marca-Modelo-Color-Corrida, por ejemplo: _Nike 8044 Blanco RT_.
+Los artículos tienen un identificador id_art, si el artículo tiene varios colores, cada color tiene un identificador id_art. Algunas veces los artículos se nombran como _Modelos_
+
+### Artículo sustituto
+Artículo que se surte por un proveedor distinto al original, cuenta con su id_art y existe una relación a qué artículo sustituye. Las ventas se deben sumar para considerar la venta total del artículo, lo mismo se debe hacer con la existencia de cada artículo sustituto.
 
 ### Marca
 Marca del artículo, existen **marcas de proveedor** por ejemplo: _Nike, Flexi, Puma_, etc. También hay **marcas propias** por ejemplo: _Vivi Shoes, Schatz, Tierra bendita,_ etc.
@@ -70,8 +74,20 @@ talla 30     90		 7%
 
 **Total       120        100%**
 
+### Curva de existencia
+Porcentaje de participación de las tallas con base a su existencia.
+
 ### Existencia
 Cantidad de pares o piezas que hay en las tiendas
 
 ### Negado
 Cantidad 0 de existencia
+
+### Venta bruta
+Pares/piezas vendidas del tienda-artículo-talla en el día.
+
+### Devolución de socio
+Pares/piezas devueltas del tienda-artículo-talla en el día.
+
+### Venta neta
+Pares/piezas vendidas - Pares/piezas devueltas, el resultado puede ser negativo cuando las devoluciones son mayores a las ventas del día.
