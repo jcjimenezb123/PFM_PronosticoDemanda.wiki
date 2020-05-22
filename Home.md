@@ -1,6 +1,5 @@
 ### Price Shoes
-Tienda de venta de artículos por catálogo en Máxico. Sus principales líneas de negocio son Calzado, Ropa y Accesorios.
-[Price Shoes](www.priceshoes.com)
+Tienda de venta de artículos por catálogo en México. Sus principales líneas de negocio son Calzado, Ropa y Accesorios. 
 
 ### Tienda
 Tienda física donde se tienen los artículos organizados por catálogo y marca. Price Shoes cuenta con 17 tiendas en la república mexicana y al rededor de 80 tiendas comunidad que dependen de una tienda matriz.
