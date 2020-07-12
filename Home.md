@@ -102,3 +102,24 @@ El dataset de ventas contiene las ventas en unidades que se tiene por cada día 
 * **Fecha** por ejemplo 01/03/2019 00:00:00 El formato es dd/mm/aaaa
 * **Existencia** Existencia en inventario por ejemplo 16
 * **Venta** Venta en piezas por ejemplo 0
+
+### Dataset de Segmentación
+* **ULT_SUST_DEF** id del artículo por ejemplo 10126
+* **TALLA_INI_MIN** talla inicial por ejemplo 25
+* **TALLA_FIN_MAX** talla final por ejemplo 30
+* **MAR_CVE_N** clave de la marca por ejemplo 64
+* **MARCA** nombre de la marca por ejemplo CONVERSE
+* **MODELO** clave del modelo del artículo por ejemplo 9697
+* **COL_CVE_N** clave del color por ejemplo 559
+* **COLOR** nombre del color por ejemplo MNO
+* **CORRIDAS** clave de las corridas por ejemplo Y1
+* **DIV_CVE_N** clave de la división por ejemplo 1
+* **DIVISION** nombre de la división por ejemplo CALZADO
+* **SEC_CVE_N** clave de la sección por ejemplo 3
+* **SECCION** nombre de la sección por ejemplo CABALLERO
+* **SBC_CVE_N** clave de la subcategoría por ejemplo 66
+* **SUBCATEGORIA** nombre de la subcategoría por ejemplo CHOCLO
+* **CAT_CVE_N** clave de la categoría por ejemplo 78
+* **CATEGORIA** nombre de la categoría por ejemplo TENIS CASUAL URBANO
+* **FPLG_CVE_N** clave de la familia por ejemplo 0
+* **FAMILIA** nombre de la familia
