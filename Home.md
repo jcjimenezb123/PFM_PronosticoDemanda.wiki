@@ -91,3 +91,14 @@ Pares/piezas devueltas del tienda-artículo-talla en el día.
 
 ### Venta neta
 Pares/piezas vendidas - Pares/piezas devueltas, el resultado puede ser negativo cuando las devoluciones son mayores a las ventas del día.
+
+### Dataset de ventas
+El dataset de ventas contiene las ventas en unidades que se tiene por cada día en una Tienda-Artículo-Talla, la estructura es
+* **Tienda** por ejemplo 4
+* **Id** id del artículo por ejemplo 1560
+* **Talla inicial** por ejemplo 25
+* **Talla final** por ejemplo 32
+* **Talla** por ejemplo 25
+* **Fecha** por ejemplo 01/03/2019 00:00:00 El formato es dd/mm/aaaa
+* **Existencia** Existencia en inventario por ejemplo 16
+* **Venta** Venta en piezas por ejemplo 0
